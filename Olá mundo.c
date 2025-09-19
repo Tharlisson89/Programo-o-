@@ -1,7 +1,7 @@
-#includ <stdio.h>
+#include <stdio.h>
 
 int main(){
-  printf("Ol, Mundo!\n");
+  printf("Olá, Mundo!\n");
   return 0;
 
 }
